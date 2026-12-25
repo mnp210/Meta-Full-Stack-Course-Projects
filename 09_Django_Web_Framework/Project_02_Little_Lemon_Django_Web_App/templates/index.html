@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Home · Little Lemon{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Mediterranean Flavors in the Heart of Chicago</h2>
+  <p>Explore our seasonal menu or reserve your table online using Django MVT forms and models.</p>
+  <p><a href="{% url 'menu' %}">Browse Menu</a> · <a href="{% url 'book' %}">Reserve a Table</a></p>
+</section>
+{% endblock %}

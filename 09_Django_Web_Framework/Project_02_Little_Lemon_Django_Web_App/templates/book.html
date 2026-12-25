@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Book a Table · Little Lemon{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Make a Reservation</h2>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Submit Booking</button>
+  </form>
+</section>
+{% endblock %}

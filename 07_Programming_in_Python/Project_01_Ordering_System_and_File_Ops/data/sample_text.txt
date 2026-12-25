@@ -1,0 +1,4 @@
+Line 1: Little Lemon opens at 11:30 AM.
+Line 2: Today's special is Lemon Herb Salmon.
+Line 3: Fresh bruschetta is prepared hourly.
+Line 4: Dessert of the day is Tiramisu.

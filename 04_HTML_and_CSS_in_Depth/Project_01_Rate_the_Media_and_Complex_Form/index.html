@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML5 Media Player, Interactive Rating, and Validated Complex Signup Form.">
+  <title>Little Lemon — Media Showcase &amp; Member Signup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p class="eyebrow">Course 04 · HTML and CSS in Depth</p>
+      <h1>Media Showcase &amp; Complex Registration Form</h1>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <section class="panel" aria-labelledby="media-heading">
+      <h2 id="media-heading">1. Rate the Media</h2>
+      <p class="subtitle">Interactive canvas-backed video/audio preview and accessible rating form.</p>
+
+      <div class="media-stage">
+        <video id="promo-video" controls width="480" height="270" poster="poster.svg" aria-label="Little Lemon kitchen ambient preview">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          <p>Your browser does not support HTML5 video. Use the interactive audio preview below.</p>
+        </video>
+        <div class="audio-box">
+          <label for="ambient-audio">Kitchen Acoustic Track (HTML5 Audio):</label>
+          <audio id="ambient-audio" controls preload="none">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+      </div>
+
+      <form id="rating-form" class="stacked-form" novalidate>
+        <div class="field-group">
+          <label for="rating">Rating (1 to 5 stars)</label>
+          <div class="range-row">
+            <input type="range" id="rating" name="rating" min="1" max="5" step="1" value="5" list="ratings">
+            <output id="rating-output" for="rating">5 / 5</output>
+          </div>
+          <datalist id="ratings">
+            <option value="1" label="1"></option>
+            <option value="2"></option>
+            <option value="3" label="3"></option>
+            <option value="4"></option>
+            <option value="5" label="5"></option>
+          </datalist>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Rating</button>
+        <p id="rating-status" class="status-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">2. Create a Complex Form</h2>
+      <p class="subtitle">Native constraint validation combined with custom password matching and feedback.</p>
+
+      <form id="signup-form" class="stacked-form" novalidate>
+        <fieldset>
+          <legend>Account Credentials</legend>
+
+          <div class="field-group">
+            <label for="username">Username (min 3 characters)</label>
+            <input type="text" id="username" name="username" required minlength="3" autocomplete="username" placeholder="amina_dev">
+          </div>
+
+          <div class="field-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="amina@example.com">
+          </div>
+
+          <div class="field-group">
+            <label for="password">Password (min 8 chars, include a number)</label>
+            <input type="password" id="password" name="password" required minlength="8" pattern="(?=.*\d).{8,}" autocomplete="new-password">
+          </div>
+
+          <div class="field-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirmPassword" required minlength="8" autocomplete="new-password">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Membership Preferences</legend>
+
+          <div class="field-group">
+            <label for="location">Preferred Branch</label>
+            <input id="location" name="location" list="branches" required placeholder="Select or type city">
+            <datalist id="branches">
+              <option value="Chicago"></option>
+              <option value="New York"></option>
+              <option value="Austin"></option>
+              <option value="Seattle"></option>
+            </datalist>
+          </div>
+
+          <div class="field-group inline-check">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and privacy notice</label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn-primary">Sign Up</button>
+        <p id="signup-status" class="status-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Course 04 · Semantic HTML5 Media &amp; Complex Constraint Forms</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

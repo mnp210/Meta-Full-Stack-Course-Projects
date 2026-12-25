@@ -1,0 +1,13 @@
+{
+  "name": "js-paradigms-functional-and-oop",
+  "version": "1.0.0",
+  "description": "Meta Course 02 labs: Functional Programming, OOP, and Array/Object Iteration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

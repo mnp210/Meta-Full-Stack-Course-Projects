@@ -1,0 +1,183 @@
+:root {
+  --olive: #495e57;
+  --lemon: #f4ce14;
+  --cream: #fdfcf7;
+  --ink: #1f2933;
+  --border: #d8dee4;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1020px, 92%);
+  margin: 0 auto;
+}
+
+.brand-header {
+  background: var(--olive);
+  color: #ffffff;
+  padding: 1.75rem 0;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-mark {
+  font-size: 2.25rem;
+}
+
+h1 {
+  margin: 0;
+  color: var(--lemon);
+}
+
+.subtitle {
+  margin: 0;
+  color: #e6ecea;
+}
+
+.main-nav {
+  background: #33423d;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.main-nav a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  background: var(--lemon);
+  color: #1f2933;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sidebar {
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 18px rgba(31, 41, 51, 0.06);
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--olive);
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-row {
+  display: grid;
+  gap: 0.35rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input:not([type="range"]) {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.cta-btn {
+  padding: 0.8rem 1.25rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--lemon);
+  color: #1f2933;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background: #e5be00;
+}
+
+.feedback {
+  margin: 0;
+  min-height: 1.4rem;
+  font-weight: 600;
+}
+
+.feedback.error {
+  color: #b91c1c;
+}
+
+.feedback.success {
+  color: #15803d;
+}
+
+.hours-list div {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.hours-list dt {
+  font-weight: 600;
+}
+
+.hours-list dd {
+  margin: 0;
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 1.25rem 0;
+  text-align: center;
+  color: #52606d;
+}

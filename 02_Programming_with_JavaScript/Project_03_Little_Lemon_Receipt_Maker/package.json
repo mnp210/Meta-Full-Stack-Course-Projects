@@ -1,0 +1,13 @@
+{
+  "name": "little-lemon-receipt-maker",
+  "version": "1.0.0",
+  "description": "Meta Course 02 Final Graded Project: Little Lemon Receipt Maker",
+  "main": "finalProject.js",
+  "scripts": {
+    "start": "node finalProject.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

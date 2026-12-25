@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Menu · Little Lemon{% endblock %}
+{% block content %}
+<h2>Our Menu</h2>
+<div class="menu-grid">
+  {% for item in menu %}
+  <article class="card">
+    <h3><a href="{% url 'menu_item' pk=item.pk %}">{{ item.name }}</a></h3>
+    <p class="price">${{ item.price }}</p>
+  </article>
+  {% empty %}
+  <p class="card">No menu items have been added yet.</p>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Little Lemon table reservation form built with semantic HTML5 and CSS3.">
+  <title>Little Lemon — Book a Table</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="brand-header">
+    <div class="container header-row">
+      <div class="brand-mark" aria-hidden="true">🍋</div>
+      <div>
+        <h1>Little Lemon</h1>
+        <p class="subtitle">Mediterranean Bistro · Chicago</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Primary">
+    <div class="container">
+      <ul>
+        <li><a href="#booking">Book a Table</a></li>
+        <li><a href="#hours">Dining Hours</a></li>
+        <li><a href="#policy">Reservation Policy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container main-grid">
+    <section id="booking" class="card" aria-labelledby="booking-heading">
+      <h2 id="booking-heading">Reserve Your Table</h2>
+      <form id="booking-form" novalidate>
+        <div class="form-row">
+          <label for="booking_date">Booking Date</label>
+          <input type="date" id="booking_date" name="booking_date" required>
+        </div>
+
+        <div class="form-row">
+          <label for="booking_people">Number of Guests (1–10): <output id="people-out" for="booking_people">4</output></label>
+          <input type="range" id="booking_people" name="booking_people" min="1" max="10" value="4">
+        </div>
+
+        <div class="form-row">
+          <label for="booking_location">Dining Area</label>
+          <input id="booking_location" name="booking_location" list="locations" required placeholder="Select location">
+          <datalist id="locations">
+            <option value="Downtown"></option>
+            <option value="Uptown"></option>
+            <option value="Outdoor Patio"></option>
+          </datalist>
+        </div>
+
+        <div class="form-row">
+          <label for="guest_email">Confirmation Email</label>
+          <input type="email" id="guest_email" name="guest_email" required placeholder="guest@example.com">
+        </div>
+
+        <button type="submit" class="cta-btn">Book Table</button>
+        <p id="booking-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <aside class="sidebar">
+      <section id="hours" class="card" aria-labelledby="hours-heading">
+        <h2 id="hours-heading">Dining Hours</h2>
+        <dl class="hours-list">
+          <div><dt>Mon – Thu</dt><dd>11:30 AM – 10:00 PM</dd></div>
+          <div><dt>Fri – Sat</dt><dd>11:30 AM – 11:30 PM</dd></div>
+          <div><dt>Sunday</dt><dd>12:00 PM – 9:00 PM</dd></div>
+        </dl>
+      </section>
+
+      <section id="policy" class="card" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">Reservation Policy</h2>
+        <p>Tables are held for 15 minutes past reservation time. Client-side validation prevents past-date reservations.</p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Little Lemon · Course 04 HTML5 Booking Form Lab</p>
+    </div>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>

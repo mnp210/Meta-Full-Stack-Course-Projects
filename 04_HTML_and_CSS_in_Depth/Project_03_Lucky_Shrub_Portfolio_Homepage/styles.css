@@ -1,0 +1,247 @@
+:root {
+  --forest: #1f4e3d;
+  --forest-deep: #143529;
+  --sage: #e9f3ee;
+  --terracotta: #c2593f;
+  --ink: #1b2622;
+  --muted: #4b5d56;
+  --surface: #ffffff;
+  --radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: #f5f7f6;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  background: var(--surface);
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #dde6e1;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: center;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--forest-deep);
+}
+
+.brand-text {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.site-nav {
+  background: var(--forest);
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0.45rem 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.5rem 1.1rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a[aria-current="page"] {
+  background: var(--terracotta);
+}
+
+.hero-banner {
+  margin: 1.75rem 0;
+  border-radius: var(--radius);
+  padding: clamp(2rem, 5vw, 3.75rem);
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(20, 53, 41, 0.94), rgba(31, 78, 61, 0.86));
+  box-shadow: 0 14px 32px rgba(20, 53, 41, 0.16);
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+}
+
+.hero-banner h1 {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.75rem, 3.6vw, 2.65rem);
+  line-height: 1.2;
+}
+
+.hero-banner p {
+  margin: 0 0 1.4rem;
+  color: #e4f0ea;
+}
+
+.hero-cta {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  background: var(--terracotta);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.hero-cta:hover,
+.hero-cta:focus-visible {
+  background: #a9472f;
+  transform: translateY(-2px);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feature-card {
+  background: var(--surface);
+  border: 1px solid #dce5e0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(27, 38, 34, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(27, 38, 34, 0.12);
+}
+
+.feature-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--sage);
+}
+
+.card-body {
+  padding: 1.25rem 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-body h2 {
+  margin: 0 0 0.5rem;
+  color: var(--forest-deep);
+  font-size: 1.25rem;
+}
+
+.card-body p {
+  margin: 0 0 1.2rem;
+  color: var(--muted);
+  flex: 1;
+}
+
+.card-link {
+  color: var(--terracotta);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+  text-decoration: underline;
+}
+
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid #dce5e0;
+  padding: 1.5rem 0;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 700;
+  color: var(--forest-deep);
+}
+
+.footer-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-card,
+  .hero-cta,
+  .site-nav a {
+    transition: none;
+  }
+  .feature-card:hover,
+  .hero-cta:hover {
+    transform: none;
+  }
+}

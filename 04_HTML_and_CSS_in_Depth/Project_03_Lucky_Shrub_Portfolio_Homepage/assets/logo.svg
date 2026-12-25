@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Lucky Shrub Emblem">
+  <rect width="80" height="80" rx="18" fill="#1f4e3d" />
+  <path d="M40 16c-11 10-16 21-16 30 0 9 7 16 16 16s16-7 16-16c0-9-5-20-16-30z" fill="#6ee7b7" />
+  <path d="M40 24v38" stroke="#143529" stroke-width="3" stroke-linecap="round" />
+</svg>

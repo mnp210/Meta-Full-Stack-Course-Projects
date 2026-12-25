@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Little Lemon · Django Routing{% endblock %}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f8fafc; color: #1e293b; }
+    header { background: #495e57; color: #f4ce14; padding: 1.25rem 2rem; }
+    nav { background: #33423d; padding: 0.65rem 2rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { color: #ffffff; text-decoration: none; font-weight: 600; }
+    main { max-width: 820px; margin: 2rem auto; background: #ffffff; padding: 1.75rem; border-radius: 12px; border: 1px solid #e2e8f0; }
+    footer { text-align: center; padding: 1rem; color: #64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Little Lemon</h1>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'drink_detail' drink_name='mocha' %}">Mocha</a>
+    <a href="{% url 'menu_category' category='mains' %}">Mains</a>
+  </nav>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer>Course 09 · Django Views, URLs &amp; Templates</footer>
+</body>
+</html>

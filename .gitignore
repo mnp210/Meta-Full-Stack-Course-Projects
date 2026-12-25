@@ -1,0 +1,46 @@
+# Operating System & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js / Front-End
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local Git lab simulation workspaces (Course 03)
+.lab_workspace/
+
+# Local databases & environment secrets
+*.sqlite3
+*.sqlite3-journal
+*.db
+.env
+.env.local
+.env.*.local
+*.log

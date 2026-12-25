@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Garden design illustration">
+  <rect width="400" height="220" fill="#e9f3ee" />
+  <rect x="40" y="40" width="320" height="140" rx="14" fill="#1f4e3d" />
+  <circle cx="130" cy="110" r="36" fill="#6ee7b7" />
+  <rect x="200" y="78" width="120" height="64" rx="8" fill="#c2593f" />
+</svg>

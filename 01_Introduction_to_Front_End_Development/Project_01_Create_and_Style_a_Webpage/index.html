@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal bio webpage built with semantic HTML5 and custom CSS3 for Meta Course 1.">
+  <title>Amina Patel — Front-End Developer Bio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 id="owner-name">Amina Patel</h1>
+      <p class="tagline">Aspiring Full-Stack Engineer · Semantic Web &amp; Accessible Interfaces</p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="card profile-card" aria-labelledby="profile-heading">
+      <div class="profile-media">
+        <img src="photo.svg" alt="Stylized avatar portrait of Amina Patel" width="200" height="200">
+      </div>
+      <div class="profile-body">
+        <h2 id="profile-heading">About Me</h2>
+        <p>
+          I am building a strong foundation in HTML5, CSS3, and modern web standards.
+          My focus is crafting readable, accessible, and responsive pages that work
+          across phones, tablets, and desktop screens without unnecessary bloat.
+        </p>
+      </div>
+    </section>
+
+    <div class="two-column-grid">
+      <section class="card" aria-labelledby="artists-heading">
+        <h2 id="artists-heading">Favorite Music Artists</h2>
+        <ul>
+          <li>A. R. Rahman</li>
+          <li>Khruangbin</li>
+          <li>Nils Frahm</li>
+          <li>Anoushka Shankar</li>
+          <li>Jon Hopkins</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="films-heading">
+        <h2 id="films-heading">Favorite Films</h2>
+        <ol>
+          <li>Arrival (2016)</li>
+          <li>Spirited Away (2001)</li>
+          <li>Interstellar (2014)</li>
+          <li>Hidden Figures (2016)</li>
+          <li>The Social Network (2010)</li>
+        </ol>
+      </section>
+    </div>
+
+    <section class="card cta-card" aria-labelledby="profile-link-heading">
+      <h2 id="profile-link-heading">Developer Profile</h2>
+      <p>Explore my code exercises, semantic layout studies, and project notes.</p>
+      <a class="primary-link" href="https://www.meta.com/" target="_blank" rel="noopener noreferrer">
+        My Profile
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with semantic HTML5 &amp; CSS3 · Meta Course 01 Practice Project</p>
+    </div>
+  </footer>
+</body>
+</html>

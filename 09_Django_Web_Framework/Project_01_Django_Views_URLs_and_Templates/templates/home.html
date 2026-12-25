@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}Home · Little Lemon{% endblock %}
+{% block content %}
+<h2>Welcome to Little Lemon</h2>
+<p>Select a drink or menu category to test dynamic URL parameters:</p>
+<h3>Drinks</h3>
+<ul>
+  {% for drink in drinks %}
+  <li><a href="{% url 'drink_detail' drink_name=drink %}">{{ drink|title }}</a></li>
+  {% endfor %}
+</ul>
+<h3>Menu Categories</h3>
+<ul>
+  {% for cat in categories %}
+  <li><a href="{% url 'menu_category' category=cat %}">{{ cat|title }}</a></li>
+  {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Plant nursery illustration">
+  <rect width="400" height="220" fill="#e9f3ee" />
+  <ellipse cx="200" cy="172" rx="110" ry="16" fill="#b7d7c8" />
+  <path d="M160 120h80l-12 52h-56z" fill="#c2593f" />
+  <circle cx="200" cy="84" r="38" fill="#1f4e3d" />
+</svg>

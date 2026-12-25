@@ -1,0 +1,13 @@
+{
+  "name": "writing-a-unit-test",
+  "version": "1.0.0",
+  "description": "Meta Course 02 Lab: Writing a Unit Test with Jest",
+  "main": "timesTwo.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
